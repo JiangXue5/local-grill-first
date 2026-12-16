@@ -1,0 +1,57 @@
+{
+  "name": "local-grill-first",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "dsh-grill-first 的 dsh-go 本地适配：原生偏好面板、原生提问提示与确认卡文案适配。",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JiangXue5/local-grill-first.git"
+  },
+  "homepage": "https://github.com/JiangXue5/local-grill-first#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "需求澄清",
+      "en": "Grill First"
+    },
+    "icon": "question",
+    "contributes": {
+      "panels": [
+        {
+          "id": "grill-first",
+          "title": {
+            "zh": "需求澄清",
+            "en": "Grill First"
+          },
+          "icon": "question",
+          "placement": [
+            "session.tab",
+            "features"
+          ],
+          "presentation": "sheet"
+        }
+      ],
+      "composer.tools": [
+        {
+          "id": "open-grill-first",
+          "label": {
+            "zh": "需求澄清",
+            "en": "Grill"
+          },
+          "icon": "question",
+          "panel": "grill-first"
+        }
+      ]
+    }
+  }
+}
